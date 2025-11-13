@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+.vscode/
+.DS_Store
+npm-debug.log
+pnpm-lock.yaml
+package-lock.json
+# Prisma
+prisma/dev.db
+prisma/dev.db-journal
+.prisma/
+# frontend build
+frontend/dist/
